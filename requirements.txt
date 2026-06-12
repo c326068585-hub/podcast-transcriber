@@ -1,0 +1,18 @@
+# HTTP 请求
+requests>=2.31.0
+
+# 音频处理
+pydub>=0.25.1
+
+# VAD 语音活性检测
+silero-vad>=5.0
+
+# 配置管理
+pyyaml>=6.0
+
+# ASR SDK（讯飞 WebSocket 通信，语音听写备用）
+websocket-client>=1.6.0
+
+# 开发/测试
+pytest>=7.0
+pytest-mock>=3.10

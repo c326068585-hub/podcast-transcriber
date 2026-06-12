@@ -1,0 +1,37 @@
+# ============================================
+# 播客语音识别工具 — 配置文件模板
+# 复制此文件为 config.yaml 并填入真实值
+# ============================================
+
+# 默认引擎
+default_engine: iflytek
+
+# 讯飞引擎配置
+engines:
+  iflytek:
+    app_id: "YOUR_APP_ID"
+    api_key: "YOUR_API_KEY"
+    api_secret: "YOUR_API_SECRET"
+    # API 地址（一般无需修改）
+    upload_url: "https://zwapi.xfyun.cn/v1/upload"
+    query_url: "https://zwapi.xfyun.cn/v1/query"
+
+# 音频预处理配置
+preprocess:
+  target_sample_rate: 16000
+  target_channels: 1
+  target_sample_width: 2
+  output_format: "wav"
+  segment_duration: 60
+
+# 轮询配置
+polling:
+  interval: 3
+  timeout: 300
+  max_retries: 100
+
+# 输出配置
+output:
+  line_width: 80
+  merge_consecutive: true
+  encoding: "utf-8"
